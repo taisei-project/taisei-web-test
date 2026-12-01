@@ -906,15 +906,6 @@ debugging mechanism, if available On Vulkan this enables validation layers.</p>
 <p>If <span class="docutils literal">1</span>, prefer to select a low-power, efficient GPU for rendering when multiple are available. Usually this would
 be the integrated GPU on a laptop with both integrated and discrete graphics.</p>
 </dd>
-<dt><span class="docutils literal">TAISEI_SDLGPU_FAUX_BACKBUFFER</span></dt>
-<dd><div class="line-block">
-<div class="line">Default: <span class="docutils literal">1</span></div>
-</div>
-<p>If <span class="docutils literal">1</span>, render the backbuffer into a staging texture before copying it to the swapchain at presentation. This is
-needed to emulate swapchain reads on SDLGPU, where the swapchain is write-only. Disabling this option eliminates the
-copy overhead, but breaks screenshots. If you don’t need the built-in screenshot functionality, it is safe to turn it
-off.</p>
-</dd>
 </dl>
 </section>
 <section id="audio">
