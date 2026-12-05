@@ -1,0 +1,96 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-05 19:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: /__w/taisei/taisei/src/stage.c:707
+#, c-format
+msgid "BGM: %s"
+msgstr ""
+
+#: /__w/taisei/taisei/src/stagedraw.c:2062
+#, c-format
+msgid "Difficulty bonus (+%i%%)"
+msgstr ""
+
+#: /__w/taisei/taisei/src/credits.c:215
+#, c-format
+msgid ""
+"Visit Us\n"
+"%s\n"
+"\n"
+"And join our Discord server\n"
+"%s"
+msgstr ""
+
+#: /__w/taisei/taisei/src/menu/options.c:1014
+msgid "Press any button on your gamepad to exit joystick testing mode"
+msgstr ""
+
+#: /__w/taisei/taisei/src/menu/options.c:1017
+#, c-format
+msgid "Press %s on your gamepad to enter joystick testing mode"
+msgstr ""
+
+#: /__w/taisei/taisei/src/menu/spellpractice.c:67
+#, c-format
+msgid "№ %d"
+msgstr ""
+
+#: /__w/taisei/taisei/src/menu/spellpractice.c:158
+#, c-format
+msgid "%g s"
+msgstr ""
+
+#: /__w/taisei/taisei/src/stageinfo.c:248
+#, c-format
+msgid "Spell %d"
+msgstr ""
+
+#: /__w/taisei/taisei/src/stageinfo.c:251
+#, c-format
+msgid "Stage %d"
+msgstr ""
+
+#: /__w/taisei/taisei/src/menu/replayview.c:99
+#, c-format
+msgid "Can't replay this stage: unknown stage ID %X"
+msgstr ""
+
+#: /__w/taisei/taisei/src/menu/replayview.c:108
+#, c-format
+msgid "Can't replay this stage: unknown player character/mode %X/%X"
+msgstr ""
+
+#: /__w/taisei/taisei/src/menu/replayview.c:149
+#, c-format
+msgid "Unknown stage %X"
+msgstr ""
+
+#: /__w/taisei/taisei/src/menu/gameovermenu.c:80
+#, c-format
+msgid "Continue (%i)"
+msgstr ""
+
+#: /__w/taisei/taisei/src/menu/gameovermenu.c:82
+msgid "Continue"
+msgstr ""
+
+#: /__w/taisei/taisei/src/cutscenes/cutscene.c:378
+#, c-format
+msgid "“%s”"
+msgstr ""

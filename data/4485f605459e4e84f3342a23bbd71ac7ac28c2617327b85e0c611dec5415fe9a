@@ -1,0 +1,27 @@
+#include "i18n/format_strings.h"
+
+const char *format_string_list[] = {
+"",
+"BGM: %s",
+"Difficulty bonus (+%i%%)",
+""
+"Visit Us\n"
+"%s\n"
+"\n"
+"And join our Discord server\n"
+"%s",
+"Press any button on your gamepad to exit joystick testing mode",
+"Press %s on your gamepad to enter joystick testing mode",
+"№ %d",
+"%g s",
+"Spell %d",
+"Stage %d",
+"Can't replay this stage: unknown stage ID %X",
+"Can't replay this stage: unknown player character/mode %X/%X",
+"Unknown stage %X",
+"Continue (%i)",
+"Continue",
+"“%s”"
+};
+
+const int format_string_list_size = 16;
