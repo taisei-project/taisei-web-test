@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-05 19:04+0000\n"
+"POT-Creation-Date: 2026-12-11 07:26+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -17,53 +17,9 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: /__w/taisei/taisei/src/stage.c:707
+#: /__w/taisei/taisei/src/cutscenes/cutscene.c:378
 #, c-format
-msgid "BGM: %s"
-msgstr ""
-
-#: /__w/taisei/taisei/src/stagedraw.c:2062
-#, c-format
-msgid "Difficulty bonus (+%i%%)"
-msgstr ""
-
-#: /__w/taisei/taisei/src/credits.c:215
-#, c-format
-msgid ""
-"Visit Us\n"
-"%s\n"
-"\n"
-"And join our Discord server\n"
-"%s"
-msgstr ""
-
-#: /__w/taisei/taisei/src/menu/options.c:1014
-msgid "Press any button on your gamepad to exit joystick testing mode"
-msgstr ""
-
-#: /__w/taisei/taisei/src/menu/options.c:1017
-#, c-format
-msgid "Press %s on your gamepad to enter joystick testing mode"
-msgstr ""
-
-#: /__w/taisei/taisei/src/menu/spellpractice.c:67
-#, c-format
-msgid "№ %d"
-msgstr ""
-
-#: /__w/taisei/taisei/src/menu/spellpractice.c:158
-#, c-format
-msgid "%g s"
-msgstr ""
-
-#: /__w/taisei/taisei/src/stageinfo.c:248
-#, c-format
-msgid "Spell %d"
-msgstr ""
-
-#: /__w/taisei/taisei/src/stageinfo.c:251
-#, c-format
-msgid "Stage %d"
+msgid "“%s”"
 msgstr ""
 
 #: /__w/taisei/taisei/src/menu/replayview.c:99
@@ -81,6 +37,40 @@ msgstr ""
 msgid "Unknown stage %X"
 msgstr ""
 
+#: /__w/taisei/taisei/src/menu/spellpractice.c:67
+#, c-format
+msgid "№ %d"
+msgstr ""
+
+#: /__w/taisei/taisei/src/menu/spellpractice.c:158
+#, c-format
+msgid "%g s"
+msgstr ""
+
+#: /__w/taisei/taisei/src/stagedraw.c:2062
+#, c-format
+msgid "Difficulty bonus (+%i%%)"
+msgstr ""
+
+#: /__w/taisei/taisei/src/menu/options.c:1014
+msgid "Press any button on your gamepad to exit joystick testing mode"
+msgstr ""
+
+#: /__w/taisei/taisei/src/menu/options.c:1017
+#, c-format
+msgid "Press %s on your gamepad to enter joystick testing mode"
+msgstr ""
+
+#: /__w/taisei/taisei/src/credits.c:215
+#, c-format
+msgid ""
+"Visit Us\n"
+"%s\n"
+"\n"
+"And join our Discord server\n"
+"%s"
+msgstr ""
+
 #: /__w/taisei/taisei/src/menu/gameovermenu.c:80
 #, c-format
 msgid "Continue (%i)"
@@ -90,7 +80,17 @@ msgstr ""
 msgid "Continue"
 msgstr ""
 
-#: /__w/taisei/taisei/src/cutscenes/cutscene.c:378
+#: /__w/taisei/taisei/src/stage.c:707
 #, c-format
-msgid "“%s”"
+msgid "BGM: %s"
+msgstr ""
+
+#: /__w/taisei/taisei/src/stageinfo.c:248
+#, c-format
+msgid "Spell %d"
+msgstr ""
+
+#: /__w/taisei/taisei/src/stageinfo.c:251
+#, c-format
+msgid "Stage %d"
 msgstr ""
